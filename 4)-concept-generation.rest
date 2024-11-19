@@ -18,6 +18,7 @@
 
 **4.2 Function tree**
 
+
 ![image](https://github.com/user-attachments/assets/3f370c6b-7d42-4e42-819d-cdfb89004b4b)
     
 
@@ -41,6 +42,29 @@
 
 
 **4.4 Generated concepts**
+
+Subfunctions      |	Concept 1	                |Concept 2	                |Concept 3	                 |Concept 4        |
+Material Type     |	plastic                  	|plastic	                |metal                  	 |plastic          |
+Energy Source     |	Electric with backup generators	|Electric with backup generators| Electric with backup generators| Thermal energy  |
+trash can  cover  |	circle                          |	                  circle|	circle	                 |square           | 
+Sensors	          |IR sensors                           |               Touch snsor     |                      IR snsor  |IR snsor         |
+batteries	  |Lithium battery                      |	Rechargeable alkaline	|Rechargeable alkaline	         |Zinc carbon      |
+Project base      |	Rotating disk                   |	Rotating disk           |	Rotating disk	         |Tilting mechanism|
+container type    |	plastic                         |Plastic	                |Tin	                         |steel container  |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 concept 1 
 ![image](https://github.com/user-attachments/assets/51316bf0-caf6-4492-8589-b5320199458a)
 

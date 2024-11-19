@@ -30,18 +30,14 @@
 
 
 **4.3 Morphological chart**
-
-
-
-
-
-
-
-
-
-
-
-
+|  Subfunctions  |Means 1             |   Means 2                |  Means 3                        |   Means4         |  Mean5              |
+|Material Type   | Plastic            | steal                    | Metals                          | Glass            |   Wood              |
+|Energy Source   |Hybrid              |solar- power              | Electric with backup generators | Thermal energy   | battery power system|                 
+|trash can cover |square              |circle                    |  trapezoid                      |triangle          |rounded rectangle    |                 
+|sensors         |Proximity Sensor    |IR sensors	         |Touch sensors                    |Level sensors     |Ultrasonic sensor    |
+|Batteries       |Lithium Battery     |Rechargeable alkaline	 |Lead acid battery                |   Ni MH Battery  |zinc carbon          |
+|Project base    |Linkage Mechanism   |	Rotating Disk	         |rotating mechanism               |Rotating cylinder |Tilting mechanism    |
+|Container type  | plastic container  |    steel container	 |wood container	           |      tin         |                     |
 
 
 **4.4 Generated concepts**

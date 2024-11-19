@@ -1,0 +1,6 @@
+| team member name | USN number |
+| ------------- | ------------- |
+| BHAVYA SRIVASTAVA | 01FE24BBT015|
+| SNEHA PATEL  | 01FE24BBT059  |
+|SHRADDHA UGARKAR |01FE24BBT010 |
+|POOJA | 01FE24BBT045|

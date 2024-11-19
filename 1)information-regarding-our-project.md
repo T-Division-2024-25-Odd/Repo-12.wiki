@@ -6,7 +6,7 @@ collecting data related
 **basic components used**
 | components  | description  |
 | ------------- | ------------- |
-| container   | a container is used in order to store the waste based o their category   |
+| container   | a container is used in order to store the waste based on their category   |
 | wire   | helps in connection between the subsystems  |
 |servo motor| to control the precise  position of an object|
 |pipe| gives a mechanical support to the system|

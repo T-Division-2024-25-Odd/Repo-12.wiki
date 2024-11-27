@@ -1,8 +1,8 @@
 
  **Establishing functions**
 
-|Team 12 | User Perspective              |	Functions from Designer perspective |
-|    --    |    --                           |              --                             |
+|Team 12 | User Perspective             |	Functions from Designer perspective |
+| -----  |    ---------                 |              ------                       |
 | 1      | should segregate	        |         Ease to use                       |
 | 2      |	                        |          easy maintaince                  |
 | 3      |	                        |          Material durability              |

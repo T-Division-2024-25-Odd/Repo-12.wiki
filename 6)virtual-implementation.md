@@ -77,6 +77,10 @@ FLOWCHART
 ![image](https://github.com/user-attachments/assets/7fc9cb4d-7af0-4432-a6a6-6f224b282d62)
 
 
+CIRCUIT DIAGRAM
+![image](https://github.com/user-attachments/assets/6e7ae28b-c96f-4070-9af9-b69694b9d430)
+
+
 
 
 

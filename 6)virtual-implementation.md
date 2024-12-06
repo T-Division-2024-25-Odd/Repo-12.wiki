@@ -1,4 +1,4 @@
-2D sketch of all parts 
+**2D SKETCH OF ALL PARTS**
 
 
 **servo motor**

@@ -1,5 +1,10 @@
 **2D SKETCH OF ALL PARTS**
 
+**BREADBOARD**
+
+![image](https://github.com/user-attachments/assets/5b03ac5d-22a4-4cd7-8530-fcbcd98c47b4)
+
+
 
 **servo motor**
 

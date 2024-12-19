@@ -79,11 +79,20 @@ CONTAINER
 
 FLOWCHART
 
-![image](https://github.com/user-attachments/assets/7fc9cb4d-7af0-4432-a6a6-6f224b282d62)
+![image](https://github.com/user-attachments/assets/0c7c3cc0-73e8-496b-9331-74c9e3c326ef)
+
 
 
 CIRCUIT DIAGRAM
 ![image](https://github.com/user-attachments/assets/6e7ae28b-c96f-4070-9af9-b69694b9d430)
+
+
+3D MODEL
+
+
+![image](https://github.com/user-attachments/assets/5def00df-4976-4427-b27c-69708a80f4c6)
+
+
 
 
 

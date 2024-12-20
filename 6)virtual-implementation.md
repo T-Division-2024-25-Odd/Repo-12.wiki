@@ -89,8 +89,9 @@ CIRCUIT DIAGRAM
 
 3D MODEL
 
+![image](https://github.com/user-attachments/assets/83085c58-d41d-4e5f-934a-5f6f3f6c3d0c)
 
-![image](https://github.com/user-attachments/assets/5def00df-4976-4427-b27c-69708a80f4c6)
+
 
 
 

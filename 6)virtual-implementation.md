@@ -71,7 +71,17 @@ BASE
 CONTAINER
 
 
-![image](https://github.com/user-attachments/assets/7c18688a-ef4d-426d-b910-44e7ddc9af66)
+![image](https://github.com/user-attachments/assets/052b2e52-ba54-4a91-84f0-6da876b33ee2)
+
+
+MECHANISM PART'S
+![image](https://github.com/user-attachments/assets/481a02cf-c06e-498b-a887-9e7684cbd5ef)
+
+![image](https://github.com/user-attachments/assets/70545888-9d7a-416c-a02a-55d2c8b3a468)
+
+![image](https://github.com/user-attachments/assets/80b8835d-5894-4675-9694-80df76a41b0c)
+
+
 
 
 
@@ -82,12 +92,14 @@ FLOWCHART
 
 
 CIRCUIT DIAGRAM
-![image](https://github.com/user-attachments/assets/6e7ae28b-c96f-4070-9af9-b69694b9d430)
+![image](https://github.com/user-attachments/assets/615456d7-30dc-4a95-935b-10b4e2aa19f5)
+
 
 
 3D MODEL
 
-![image](https://github.com/user-attachments/assets/82828eda-48c2-404f-af7e-6c387dbbff6e)
+![image](https://github.com/user-attachments/assets/13412406-9ad8-4793-a006-cb6cc78072c5)
+
 
 
 

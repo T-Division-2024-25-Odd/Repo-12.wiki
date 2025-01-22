@@ -42,9 +42,6 @@
 ![image](https://github.com/user-attachments/assets/6f4856c3-90a5-43ae-b0b8-d7532ee1bd16)
 
 
-**base**
-
-![image](https://github.com/user-attachments/assets/fa2c09af-c0df-4dfe-b819-93317a0c7f47)
 
 **3D MODELLING**
 

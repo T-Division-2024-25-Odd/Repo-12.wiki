@@ -12,7 +12,8 @@
 |total|  |  55| datum| 18| 42|
 
 **selected design**
-![image](https://github.com/user-attachments/assets/ce18d10a-e8b5-422e-aa89-5a8f6d399077)
+![image](https://github.com/user-attachments/assets/afdb7e39-a2bb-49cc-8e18-bc26dafd1f5b)
+
 
 
 **justification for the given score**
